@@ -1,0 +1,32 @@
+body{ font-family: Arial, Helvetica, sans-serif; 
+    background:#f7f7f7; 
+    color:#333; }
+.container{ width:960px; margin:20px auto; 
+    background:#fff; padding:18px; 
+    box-shadow:0 2px 8px rgba(0,0,0,0.06); }
+h1{ margin-top:0 }
+.table{ width:100%; 
+    border-collapse:collapse; 
+    margin-top:12px }
+.table th, .table td{ border:1px solid #ddd; 
+    padding:8px; 
+    text-align:left }
+.form-group{ margin-bottom:10px }
+input, select, textarea{ padding:6px; 
+    width:100%; 
+    box-sizing:border-box }
+button{ padding:8px 12px; 
+    cursor:pointer }
+.nav{ margin-bottom:12px }
+.nav a{ margin-right:10px }
+.alert{ padding:8px; 
+    background:#ffefef; 
+    border:1px solid #f2c2c2; 
+    margin-bottom:12px; }
+.week-grid{ width:100%; 
+    border-collapse:collapse; 
+    margin-top:12px; }
+.week-grid th, .week-grid td{ border:1px solid #ddd; 
+    padding:8px; 
+    min-width:120px; 
+    vertical-align:top }
